@@ -1,0 +1,254 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #1f2b26;
+    color: #f4efe6;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #1f2b26;
+    color: #f4efe6;
+    overflow-x: hidden;
+  }
+}
+
+.font-heading {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-reading {
+  font-family: 'Lora', Georgia, serif;
+}
+
+/* Cozy botanical olive-sage plaster library wall with subtle warm ceiling lamp wash */
+.library-room-wall {
+  background-color: #212e29;
+  background-image:
+    radial-gradient(ellipse 65% 50% at 28% 0%, rgba(246, 206, 138, 0.14) 0%, transparent 66%),
+    radial-gradient(ellipse 55% 45% at 85% 95%, rgba(16, 23, 20, 0.55) 0%, transparent 70%),
+    linear-gradient(180deg, #273630 0%, #1d2824 55%, #17201d 100%);
+}
+
+/* Subtle organic plaster texture */
+.wall-texture {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* =========================================================
+   PHYSICAL WALNUT WOODEN BOOKCASE (3-TIER COHESIVE CABINET)
+   ========================================================= */
+.wood-frame-outer {
+  background: linear-gradient(180deg, #5e3d26 0%, #4b2f1c 50%, #3a2314 100%);
+  box-shadow:
+    0 28px 60px rgba(8, 12, 10, 0.62),
+    0 8px 20px rgba(8, 12, 10, 0.4),
+    inset 0 1px 0 rgba(255, 224, 184, 0.24),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.45);
+}
+
+.wood-crown {
+  background: linear-gradient(
+    180deg,
+    #775034 0%,
+    #5f3d26 38%,
+    #482d1a 84%,
+    #351f11 100%
+  );
+  box-shadow:
+    0 6px 14px rgba(0, 0, 0, 0.45),
+    inset 0 2px 1px rgba(255, 228, 190, 0.28);
+}
+
+.wood-cubby-back {
+  background:
+    radial-gradient(ellipse 85% 40% at 50% 0%, rgba(255, 212, 148, 0.08) 0%, transparent 72%),
+    linear-gradient(180deg, #1b110b 0%, #261810 45%, #1d120c 100%);
+  box-shadow:
+    inset 0 12px 20px rgba(0, 0, 0, 0.58),
+    inset 8px 0 14px rgba(0, 0, 0, 0.36),
+    inset -8px 0 14px rgba(0, 0, 0, 0.36);
+}
+
+.wood-shelf-plank {
+  background: linear-gradient(
+    180deg,
+    #7e5638 0%,
+    #68442a 24%,
+    #52341e 76%,
+    #3a2313 100%
+  );
+  box-shadow:
+    0 6px 12px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 228, 192, 0.32),
+    inset 0 -1px 2px rgba(0, 0, 0, 0.42);
+}
+
+.wood-plinth {
+  background: linear-gradient(180deg, #4b2f1c 0%, #372112 65%, #27160c 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 218, 174, 0.18);
+}
+
+.brass-tag {
+  background: linear-gradient(180deg, #deb86c 0%, #be9040 55%, #996e28 100%);
+  color: #211509;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 246, 218, 0.65),
+    0 2px 5px rgba(0, 0, 0, 0.45);
+}
+
+/* =========================================================
+   SMOOTH ZERO-FLICKER BOOK SPINE (GPU transform ONLY!)
+   ========================================================= */
+.shelf-book-slot {
+  /* Fixed layout slot — NEVER changes width on hover so cursor never oscillates */
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+
+.shelf-book-visual {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 3px 3px 1px 1px;
+  transform: translate3d(0, 0, 0);
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 200ms ease;
+  will-change: transform;
+  box-shadow:
+    inset 4px 0 7px rgba(255, 255, 255, 0.16),
+    inset -4px 0 8px rgba(0, 0, 0, 0.38),
+    inset 0 2px 3px rgba(255, 255, 255, 0.16),
+    2px 0 6px rgba(0, 0, 0, 0.46);
+}
+
+/* Top cream paper edge peeking slightly at the head of each upright book */
+.shelf-book-visual::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 3px;
+  right: 3px;
+  height: 3px;
+  border-radius: 1px 1px 0 0;
+  background: linear-gradient(90deg, #dcd2bf 0%, #f3ecdd 45%, #d6cbb6 100%);
+  opacity: 0.9;
+}
+
+.shelf-book-slot:hover .shelf-book-visual,
+.shelf-book-slot:focus-visible .shelf-book-visual,
+.shelf-book-slot[data-active='true'] .shelf-book-visual {
+  transform: translate3d(0, -11px, 0) scale(1.03);
+  box-shadow:
+    inset 5px 0 8px rgba(255, 255, 255, 0.22),
+    inset -4px 0 8px rgba(0, 0, 0, 0.35),
+    0 14px 22px rgba(0, 0, 0, 0.62),
+    0 0 0 1.5px rgba(242, 206, 134, 0.85);
+}
+
+.book-cloth-grain {
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.03) 0px,
+      rgba(0, 0, 0, 0.03) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+}
+
+.spine-vertical-title {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* Warm Reading Desk Dossier Paper */
+.desk-paper {
+  background-color: #fbf7ee;
+  color: #1f1c18;
+  box-shadow:
+    0 24px 50px rgba(8, 12, 10, 0.45),
+    0 2px 6px rgba(8, 12, 10, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+/* =========================================================
+   REAL PAGE-FLIP BOOK STYLING (StPageFlip)
+   ========================================================= */
+.flipbook-page {
+  background-color: #fbf7ee;
+  color: #1f1c18;
+  overflow: hidden;
+  user-select: none;
+}
+
+.flipbook-page-left {
+  background-image: linear-gradient(
+    90deg,
+    rgba(42, 30, 16, 0.04) 0%,
+    transparent 6%,
+    transparent 88%,
+    rgba(35, 24, 12, 0.09) 96%,
+    rgba(24, 16, 8, 0.2) 100%
+  );
+  border-right: 1px solid #dfd6c4;
+}
+
+.flipbook-page-right {
+  background-image: linear-gradient(
+    90deg,
+    rgba(24, 16, 8, 0.2) 0%,
+    rgba(35, 24, 12, 0.08) 4%,
+    transparent 12%,
+    transparent 94%,
+    rgba(42, 30, 16, 0.04) 100%
+  );
+}
+
+.dropcap-book::first-letter {
+  font-family: 'Fraunces', Georgia, serif;
+  float: left;
+  font-size: 3rem;
+  line-height: 0.86;
+  padding-right: 0.5rem;
+  padding-top: 0.12rem;
+  font-weight: 600;
+  color: #2c241b;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 195, 168, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 195, 168, 0.55);
+}
